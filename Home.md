@@ -9,6 +9,7 @@ Requirements:
 usage: main.py [-h] [-a [ADDRESS]] [-i [INTERFACE]] [-w [WINDOW]] [-n [BUFFER]] [-c [CYCLE]]
 
 optional arguments:
+
   -h, --help      show this help message and exit
 
   -a [ADDRESS]    IP address or name of server
