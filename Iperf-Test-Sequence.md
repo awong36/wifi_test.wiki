@@ -1,4 +1,4 @@
-# Welcome to the WiFi_test wiki!
+# Welcome to the WiFi Test wiki!
 
 This module uses iperf package for Linux distributions. The python script establishes a test sequence and logs the results.
 
