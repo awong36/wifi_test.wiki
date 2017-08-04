@@ -1,15 +1,15 @@
-Welcome to the wifi_test wiki!
+# Welcome to the WiFi_test wiki!
 
 This module uses iperf package for Linux distributions. The python script establishes a test sequence and logs the results.
 
-Requirements:
+#### Requirements:
 * iperf server (either with another computer or router running Openwrt)
 * iperf2 or iperf3 package for Linux distribution (similar command lines)
 * argparse for python (should be included in most python releases, otherwise copy argparse.py to system path)
 
-usage: main.py [-h] [-a [ADDRESS]] [-i [INTERFACE]] [-w [WINDOW]] [-n [BUFFER]] [-c [CYCLE]]
+#### usage: main.py [-h] [-a [ADDRESS]] [-i [INTERFACE]] [-w [WINDOW]] [-n [BUFFER]] [-c [CYCLE]]
 
-optional arguments:
+#### optional arguments:
 
   -h, --help      show this help message and exit
 
